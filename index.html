@@ -770,11 +770,6 @@ curl --request POST --header <span class="s1">'X-Authorization: smso-api-key'</s
 <td>ID of a sender accessible to the account. Required at general level for the <code>&quot;to&quot;</code> format. For <code>&quot;messages&quot;</code>, it can be defined at general level or in each message.</td>
 </tr>
 <tr>
-<td>label</td>
-<td>No</td>
-<td>The sender label/name; defaults to the name of the selected sender.</td>
-</tr>
-<tr>
 <td>type</td>
 <td>No</td>
 <td><code>marketing</code> / <code>transactional</code> / <code>otp</code> / <code>spam</code> / <code>priority</code>. Default: <code>transactional</code>. The account configuration may enforce another type.</td>
@@ -837,7 +832,7 @@ curl --request POST --header <span class="s1">'X-Authorization: smso-api-key'</s
 <tr>
 <td>common options</td>
 <td>No</td>
-<td>Any of the common options listed above: <code>sender</code>, <code>label</code>, <code>type</code>, <code>webhook</code>, <code>webhook_status</code>, <code>webhook_responses</code>, <code>ttl</code>, <code>generate_unsubscribe_link</code>, <code>remove_special_chars</code>.</td>
+<td>Any of the common options listed above: <code>sender</code>, <code>type</code>, <code>webhook</code>, <code>webhook_status</code>, <code>webhook_responses</code>, <code>ttl</code>, <code>generate_unsubscribe_link</code>, <code>remove_special_chars</code>.</td>
 </tr>
 </tbody></table>
 
